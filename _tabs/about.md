@@ -285,9 +285,15 @@ html[data-mode="light"] .cv { --cv-accent: #b8002e; }
   </div>
 
   <div class="board-row">
-    <span class="rank na">7TH</span>
+    <span class="rank na">FINAL</span>
     <span class="event">HACKSIUM BUSAN</span>
     <span class="team">일단 조니워커 블루를 마셔봐</span>
+    <span class="year">2026</span>
+  </div>
+   <div class="board-row">
+    <span class="rank na">5TH</span>
+    <span class="event">Hitcon CTF</span>
+    <span class="team">Korea Hacking Club Alliance</span>
     <span class="year">2026</span>
   </div>
 </div>
