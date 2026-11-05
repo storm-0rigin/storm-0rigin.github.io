@@ -291,7 +291,7 @@ html[data-mode="light"] .cv { --cv-accent: #b8002e; }
     <span class="year">2026</span>
   </div>
    <div class="board-row">
-    <span class="rank na">5TH</span>
+    <span class="rank na">4TH</span>
     <span class="event">Hitcon CTF</span>
     <span class="team">Korea Hacking Club Alliance</span>
     <span class="year">2026</span>
