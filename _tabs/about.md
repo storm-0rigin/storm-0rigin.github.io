@@ -7,8 +7,9 @@ order: 4
 .cv {
   --cv-accent: #ff4d6a;
   --cv-mono: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, monospace;
+  --cv-award: #3fb950;
 }
-html[data-mode="light"] .cv { --cv-accent: #b8002e; }
+html[data-mode="light"] .cv { --cv-accent: #b8002e; --cv-award: #1a7f37; }
 
 /* ---- Intro ---- */
 .cv .cv-head {
@@ -122,6 +123,13 @@ html[data-mode="light"] .cv { --cv-accent: #b8002e; }
 }
 .cv .board .rank.na { font-size: 0.7rem; letter-spacing: 0.1em; }
 .cv .board .event { color: var(--heading-color); font-weight: 600; }
+/* Award name as a second line under the event, so the rank column stays narrow */
+.cv .board .event .award {
+  display: block;
+  font-weight: 400;
+  font-size: 0.85rem;
+  color: var(--cv-award);
+}
 .cv .board .team { color: var(--text-muted-color); }
 .cv .board .year {
   font-family: var(--cv-mono);
@@ -294,6 +302,14 @@ html[data-mode="light"] .cv { --cv-accent: #b8002e; }
     <span class="rank na">4TH</span>
     <span class="event">Hitcon CTF</span>
     <span class="team">Korea Hacking Club Alliance</span>
+    <span class="year">2026</span>
+  </div>
+  <div class="board-row">
+    <span class="rank na top">AWARD</span>
+    <span class="event">ACDC
+      <span class="award">KIISC President's Award</span>
+    </span>
+    <span class="team">0x616a6f75</span>
     <span class="year">2026</span>
   </div>
 </div>
